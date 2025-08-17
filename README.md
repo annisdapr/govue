@@ -19,13 +19,6 @@ A minimal full-stack starter for **user management** built with:
   - [Auth](#auth)
   - [Users (Protected)](#users-protected)
   - [Response Shapes](#response-shapes)
-  - [Auth Flow](#auth-flow)
-- [CORS & Middleware](#cors--middleware)
-- [Environment Variables](#environment-variables)
-- [Development Tips](#development-tips)
-- [Production Notes](#production-notes)
-- [Troubleshooting](#troubleshooting)
-- [License](#license)
 
 ---
 
